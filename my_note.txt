@@ -1,1 +1,8 @@
 this is a test sentence.
+From course: how to save every checkpoint
+Save your notebook.
+Git tab: click + next to your notebook to stage it. Never the + on the Untracked heading.
+Write a message, click Commit.
+Click push (cloud, up arrow).
+Open your repository on GitHub and check your commit is there.
+If it is not on GitHub, I can’t see it.
